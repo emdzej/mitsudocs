@@ -4,6 +4,10 @@ A static web application for browsing scanned Mitsubishi Pajero / Montero / Shog
 
 > **Note:** The `source/` (original PDFs) and `data/` (processed images and indexes) directories are not included in this repository. You must supply your own scanned manual PDFs and run the data processing pipeline to generate the required data files.
 
+## User Guide
+
+See the [User Guide](docs/USER_GUIDE.md) for a visual tour of all features with screenshots.
+
 ## Features
 
 - **Document Browser** — tree navigation, 1-page / 2-page layout, fit modes, zoom-to-cursor, panning, keyboard shortcuts
