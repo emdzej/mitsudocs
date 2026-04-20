@@ -1,0 +1,24 @@
+services:
+  # Init container — builds the data image and populates the shared volume
+  data:
+    build:
+      context: .
+      dockerfile: data.Dockerfile
+    image: mitsudocs-data
+    volumes:
+      - manuals:/mnt/data
+
+  viewer:
+    build: .
+    image: mitsudocs-viewer
+    ports:
+      - "3000:80"
+    volumes:
+      - manuals:/usr/share/nginx/html/data:ro
+    restart: unless-stopped
+    depends_on:
+      data:
+        condition: service_completed_successfully
+
+volumes:
+  manuals:

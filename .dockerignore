@@ -1,0 +1,11 @@
+node_modules
+.svelte-kit
+build
+.venv
+data
+source
+thumbnails
+.DS_Store
+*.pyc
+__pycache__
+webapp

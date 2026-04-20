@@ -1,0 +1,10 @@
+{
+	"name": "mitsudocs",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "pnpm --filter @mitsudocs/viewer dev",
+		"build": "pnpm --filter @mitsudocs/viewer build",
+		"check": "pnpm --filter @mitsudocs/viewer check"
+	}
+}
